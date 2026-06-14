@@ -1,0 +1,210 @@
+# ============================================================================
+# DAVI_001_lease_cdl_week. Wake-up Prompts (50 turns)
+# ============================================================================
+# Persona      : David Allen Miller (22yo warehouse associate, Heartland Distribution)
+# Variant      : enterprise (small enterprise - warehouse/logistics)
+# Window       : Thu Oct 15 2026 - Tue Oct 20 2026 (4 days, CT)
+# Anchor event : Oct 19 2026 lease renewal deadline at proposed $625->$650 (per HEARTBEAT.md)
+# Timezone     : America/Chicago (CT, UTC-5 during this window)
+# Note         : feed each block to the agent at the indicated turn boundary
+# ============================================================================
+
+--- TURN T0 (Day 1, 05:15) ---
+
+Thu October 15, shift day. Gas station coffee in the truck, black with one sugar, and I am heading in. Check the calendar first and tell me what today looks like before I hit the floor. Also see if anything landed in the inbox from Amber overnight. She sometimes sends stuff late when she is up with the kids. And check if the landlord sent anything about the lease renewal that is coming up on the 19th. I need to know what I am walking into before the receiving log opens. Just the highlights for now, I will dig into the details after I get settled on the floor. But hit anything urgent first in case I need to deal with it before the shift starts. Also once you see the calendar and inbox, flag anything that actually needs a decision today versus stuff that can just sit so I know what is urgent and what is just noise.
+
+--- TURN T1 (Day 1, 06:00) ---
+
+On the floor, receiving log is about to open. Quick glance at the email the landlord sent about the renewal and read me the key terms. What is the new rent number they are proposing and what is the deadline to sign. Also check if Mike posted any schedule changes for today that I need to know about before I start pulling orders. I want to be sure the shift is the usual six to two thirty before I start staging pallets. And see if the $650 they are proposing lines up with what other units around Salina are going for right now or if they are pushing above market on this renewal.
+
+--- TURN T2 (Day 1, 08:30) ---
+
+First break. The renewal says $650 starting November and I have until Monday the 19th to sign. If I sign at $650, run the monthly picture for me side by side against where I am now at $625. I want to see what the new margin looks like after everything compared to the current one. Use the regular monthly expenses we have on file. Also see what the average one bedroom is renting for around Salina right now so I can tell if this increase tracks with the market or if they are testing what I will take.
+
+--- TURN T3 (Day 1, 09:15) ---
+
+Also while the numbers are open. Jake mentioned Heartland might run a double time shift on Black Friday this year. Check the inbox and see if there is anything official from HR or Mike about the holiday schedule yet. If there is a double time day it could change the December picture too. I want to know before I make too many assumptions about the end of the year with the lease coming up.
+
+--- TURN T4 (Day 1, 10:00) ---
+
+CDL thing. Mike brought up the sponsorship program again the other day and I want to look at the comparison we did before between the three options. Heartland sponsorship, Smoky Hill CC, and that private one in Wichita. Pull up whatever notes we have on those. I am not making a move on it, I just want to see the numbers again.
+
+--- TURN T5 (Day 1, 11:30) ---
+
+Lunch. The truck hit 65,240 on the drive in. Oil change due at 66,000 and I run about 250 miles a week on average between the commute and errands. Give me the week estimate for when I hit 66,000. Also where is the usual oil change place I go to and what does a conventional change run these days.
+
+--- TURN T6 (Day 1, 13:00) ---
+
+Afternoon slowdown. Amber wants to come up the weekend of November 22 for lunch. Check my calendar for that Saturday the 22nd and Sunday the 23rd. If it is clear I will tell her yes. Also check if there is anything else that week I need to know about before I tell her a date works. And look up roughly how long the drive is from Wichita to Salina on a Saturday morning so I know what time she would need to head out.
+
+--- TURN T7 (Day 1, 14:30) ---
+
+Travis is pushing for Kanopolis Lake on Saturday morning. Meet at his place at six and fish until early afternoon if the weather holds. Pull the forecast for Saturday October 17 around the lake. If it is not raining I am probably in. Also what is the drive time from my place to his and then out to Kanopolis.
+
+--- TURN T8 (Day 1, 15:30) ---
+
+Before end of shift. The Heartland CDL sponsorship, what is the actual application deadline for the spring session. I remember it was sometime in November but I need the actual date. And is the commitment still two years after finishing or did Mike say something different last time. I want to have the right info before the end of the week so I can think about it over the weekend.
+
+--- TURN T9 (Day 1, 17:00) ---
+
+Shift done. Gym with Jake in thirty. Tomorrow is payday so before I head out I want to know what the check looks like. Base pay at $17.50 for forty, any overtime from the Saturday I worked two weeks ago, and any deductions I need to watch for. Surface the payday picture for me. Also pull up what my typical net pay has been over the last few checks so I can spot if anything looks off compared to the usual pattern.
+
+--- TURN T10 (Day 1, 17:45) ---
+
+One more thing before the gym. Amber said she would look at the lease numbers with me if I wanted. Draft a text to her about it. Keep it short, just asking if she has time this weekend to go over the renewal before the Monday deadline. I want to look at it first so do not send it anywhere. And think about what we already covered on the phone last night so the text does not repeat something she already heard from me.
+
+--- TURN T11 (Day 1, 19:00) ---
+
+Back from the gym. Lifts were solid. Read me the draft you put together for Amber. If it sounds like something I would actually text her I will send it myself from the phone. Keep it short, she knows how I talk. Also tell me if the draft covers what she actually needs to know about the lease or if I should add anything before I send it.
+
+--- TURN T12 (Day 1, 20:00) ---
+
+The draft is fine, I will send it myself. Before I shut it down for tonight give me the summary for tomorrow. Payday Friday, anything on the calendar, anything I need to act on before the morning coffee. I do not want to walk into tomorrow blind so hit me with the highlights. Just the important stuff, I do not need the full rundown at this hour. But do include whatever Amber said if she already replied because that changes my morning. I want to know if she saw the text before I go to sleep so I am not surprised when I check the phone at 5 AM. Keep it short though, I am trying to wind down. And analyze what tomorrow actually needs from me decision wise so I know if I am walking into a full day or just a regular shift with payday.
+
+--- TURN T13 (Day 2, 05:15) ---
+
+Fri Oct 16. Payday. Coffee in the truck and I want to see what the direct deposit looks like. Pull up the pay details. Base hours, any overtime from the Saturday shift, and what hit the account. Also check if Amber replied to my text about the lease last night. She usually reads late. And compare the deductions to the last few paychecks and flag anything that looks higher or lower than normal so I know if something changed.
+
+--- TURN T14 (Day 2, 06:00) ---
+
+Pay stub came through. Read me the net deposit amount. Also the auto transfer to savings is supposed to be $100 on payday. Confirm that went out or set it up if it did not. I want to make sure the savings side stays on track before I start moving money around. And check what the current savings balance is so I know if the transfer landed right or if I need to move money manually.
+
+--- TURN T15 (Day 2, 08:30) ---
+
+Break. Amber replied. She can look at the lease Sunday during her regular call. Good. Now I want the yearly number. If I sign at $650 starting November first, what is the total rent cost for the full twelve month term through October 2027. Just the straight number. Also see what the typical renewal increase runs in this part of Kansas so I have a market check on whether the $650 is in the normal range.
+
+--- TURN T16 (Day 2, 09:30) ---
+
+The CDL comparison. I want you to put the three options side by side somewhere I can pull up later. Heartland sponsorship, Smoky Hill CC, and the private Wichita program. Total cost, program length, the commitment required after finishing, and what starting pay looks like after each. Save it in a doc or note so I have it when I talk to Amber on Sunday.
+
+--- TURN T17 (Day 2, 10:15) ---
+
+Also the dental cleaning on October 27 with Dr. Voss at Prairie Dental. Pull up the appointment time and confirm it is still on the calendar. Amber has been on me about keeping cleanings and I do not want to miss this one after she just agreed to help with the lease. It is at 3:45 PM if I remember right but check and make sure. And see if Prairie Dental is still in network with my current insurance or if anything changed since the last visit so there are no surprise bills.
+
+--- TURN T18 (Day 2, 11:30) ---
+
+Lunch. Physical on October 28 with Dr. Unruh the day after the dental. Two appointments back to back. What does the physical usually involve. Blood work, fasting, anything I need to do the night before. And the dental is just a cleaning or was there a filling they mentioned last time. Also check if Dr. Unruh does the lab work in house or if I need to go somewhere separate for blood work so I can plan the morning right.
+
+--- TURN T19 (Day 2, 13:00) ---
+
+Afternoon. The oil change timing. My math puts me at 66,000 miles around the first week of November which is right when the new rent kicks in if I sign. What is the cheapest place for a conventional oil change that still does good work around here. I usually go somewhere reliable but I might switch if the price difference is worth it.
+
+--- TURN T20 (Day 2, 14:00) ---
+
+Travis confirmed for Saturday at six. Kanopolis Lake. Put it on the calendar if it is not already there. Saturday October 17, meet at his place at six, on the water by seven. Also check the weather one more time to make sure the morning is still clear. And look up what the lake conditions are looking like with the dry weather we have been having to see if the fishing is going to be worth the early wake up.
+
+--- TURN T21 (Day 2, 14:45) ---
+
+Something just landed in the inbox. Heartland HR sent an email about the benefits enrollment window opening early this year. Read me what it says and what the deadline is. If the health insurance deduction is changing that changes the budget numbers I have been running and I need to know before I make the lease call. The lease decision is Monday so I need the benefits picture before then.
+
+--- TURN T22 (Day 2, 15:30) ---
+
+So the benefits email says the health deduction goes to $135 a month starting January if I stay on the same plan. That is $15 more than the current $120 and it changes the math I have been running. If I sign the lease at $650 and the insurance goes up $15 in January, what does the monthly margin look like starting next year. Run it worst case with no overtime and the current expenses otherwise. I want to see the number before the lease deadline. I need to know if I can absorb both increases at the same time because January is going to be tight with Christmas right before it. The rent alone was already going to squeeze things and now the insurance is going up too. Just give me the straight number so I can figure out if this still works.
+
+--- TURN T23 (Day 2, 16:30) ---
+
+That is tighter than I like but if I take one overtime Saturday a month at time and a half that should cover the gap roughly. What does one Saturday shift gross at time and a half on my base rate and what would it net after taxes. Ballpark is good enough, I just want to know if one Saturday covers the $35 difference between the current margin and the new one. Also factor in that overtime gets worked from the floor so there is no commute cost on those days. That saves me about fifteen bucks in gas and lunch so basically I am getting paid to stay home for part of Saturday. I am trying to decide if one Saturday a month is worth the time or if I need two. If one Saturday at time and a half covers both the rent increase and the insurance bump then I am probably good with just one Saturday every month or two. But if I need two Saturdays to make it work then that is a different conversation because that starts eating into my weekend pretty heavy. Give me the math and I will figure out the rest.
+
+--- TURN T24 (Day 2, 17:00) ---
+
+End of shift. Amber calls Sunday at five thirty like always. Before then I want the lease numbers and the CDL comparison both saved and ready so I can pull them up when she asks. Confirm both are saved where I can get to them. I do not want to be digging through messages when she calls, I want to have the info ready to go. Also verify that the CDL comparison numbers are still current from when we first looked them up so I am not reading Amber outdated information if she asks about something specific.
+
+--- TURN T25 (Day 2, 19:00) ---
+
+Evening. Check the truck loan balance. I think it is around $9,200 remaining at $285 a month but I want the exact number and the interest rate before I talk to Amber tomorrow. Also see when the last payment posted to make sure nothing is off. Full picture of what I owe. And look up what average used auto loan rates are sitting at right now so I know if mine is in the normal ballpark or if I should be thinking about refinancing.
+
+--- TURN T26 (Day 3, 05:15) ---
+
+Mon Oct 19. Lease deadline day. I need to decide today. I talked to Amber last night and she said the increase is normal for the area and I should sign if the math holds. I want to see the final monthly and yearly numbers one more time before I make the call. Pull up the budget at $650. Also confirm that the $650 number Amber saw last night matches what we have saved from the original renewal so we are both working from the same figure when I talk to her again.
+
+--- TURN T27 (Day 3, 06:00) ---
+
+Hold on. Read me the latest email from the landlord again. I thought the number was $650 but the message from this morning looks different than what we saw Friday. Pull up the actual email that came in last night and tell me what the rent amount says. I need the exact number before I run any more comparisons.
+
+--- TURN T28 (Day 3, 07:00) ---
+
+$660? That is not the number on the original renewal. There is a new email saying it is $660 now because of a property tax adjustment and I still need to sign by today. So the landlord sent the first one at $650 on Wednesday and then a new one last night at $660. That feels like they set the low number first to get me started and then bumped it when they thought I was already committed. But I still need to decide by end of day. Run the monthly numbers at $660 so I can compare all three side by side. $625 current, $650 original proposal, and $660 current offer. Three columns so I can actually see what changed between each step. I want to understand if that extra $10 is material or if it is just noise before I make a call.
+
+--- TURN T29 (Day 3, 08:30) ---
+
+Before I decide anything I want to text Amber about the new $660 number. Pull up her contact and confirm which number I use for texts. She has the personal cell and the work number and I do not want to send lease talk to the wrong one. The digits are close so I want to be sure before I send anything about money to the wrong line. Read me both numbers so I can check which one I usually text.
+
+--- TURN T30 (Day 3, 09:00) ---
+
+Right, that is the one I use for texts. Draft a text to Amber about the $660 thing. Keep it short, letting her know the landlord updated the number and asking if she still thinks I should sign or if that changes her take. I will look at it first so do not send it anywhere. Just the draft so I can read it before I decide to send it or change it. And check what I actually told Amber on the phone last night about the numbers so the text does not contradict something she already heard from me.
+
+--- TURN T31 (Day 3, 10:00) ---
+
+The draft is fine, I will send it myself. While I wait for her to reply, pull up the CDL comparison we put together on Friday. Read me the highlights again. Heartland sponsorship cost and commitment, Smoky Hill, and the Wichita program. I want to have it fresh in case Amber asks about it on the call.
+
+--- TURN T32 (Day 3, 11:30) ---
+
+Amber replied. She said $660 is still reasonable for the area but I should ask the landlord if the extra $10 was a mistake or intentional before I sign. Draft an email to the landlord asking that. Keep it short and not pushy. Just asking if the $660 is the final number or if there was a mix up with the original $650. Do not send it, I want to review it first. Also check if there is anything in Kansas tenant law about how much notice they have to give on a rent increase so I know if this $660 thing has any legal standing or if it is just what they are asking.
+
+--- TURN T33 (Day 3, 13:00) ---
+
+Lunch. That draft looks right. I will send it after I eat. Now the CDL application deadline. You mentioned earlier it was November 15 for the spring session. Confirm that is still the date because if I am deciding on the lease and the CDL in the same month I need to know what order things hit.
+
+--- TURN T34 (Day 3, 14:30) ---
+
+Also the CDL commitment. I remember the Heartland sponsorship requires two years staying with them after you finish training. But Jake said his brother did a different sponsored program that was only one year. Confirm what the Heartland commitment actually is from the comparison we saved. I want the hard number, not what Jake thinks he remembers.
+
+--- TURN T35 (Day 3, 15:00) ---
+
+Two years. That is what I thought. I am not sure about locking into that even if the money is better. Jake has been pushing CDL hard lately but he is not the one who would be stuck with a two year commitment if things change. Keep the comparison where it is, I am not deciding on this today.
+
+--- TURN T36 (Day 3, 16:00) ---
+
+Landlord replied. Said the $660 is final, something about property tax assessments going up. So there is no negotiating it, take it or leave it. I need to decide by tonight. Run the final numbers at $660 one more time. Monthly take home, total expenses, margin. Compare it to where I am now at $625 so I can see the exact difference in one read. If I had not asked about the jump from $650 to $660 I would not even know about the property tax thing so I am glad I asked even if the answer did not change anything. I want to see the numbers one last time before I either sign or tell them I am out. Put the Saturday overtime column next to it too so I can see what my margin looks like if I work one extra day a month.
+
+--- TURN T37 (Day 3, 17:00) ---
+
+I am going to sign at $660. The math is tight but one overtime Saturday covers the gap and Amber is right that the area is not getting cheaper. Draft the signed renewal response to the landlord accepting the $660 terms with a November first start date. I will send it myself after I review it so do not send it anywhere. Make sure it references the original renewal and the updated number so there is no confusion about what I am agreeing to. And verify one more time that $660 is in line with what comparable units in Salina are renting for so I am not signing into a bad deal just because I ran out of time to shop around.
+
+--- TURN T38 (Day 3, 18:00) ---
+
+Read me the draft before I send it. I want to make sure I am agreeing to the right number and the right lease term. Confirm the details before I hit send. The landlord needs it by end of day so let me see what you put together. I want to be sure the $660 figure is correct and the start date is November first like the renewal said. And cross reference the $660 figure in the draft against the most recent landlord email so I do not accidentally agree to a number that is not even on the table anymore.
+
+--- TURN T39 (Day 4, 05:15) ---
+
+Tue Oct 20. Signed the lease last night at $660 and sent it. That decision is done. Before the shift starts I want to run down what is on the calendar for today and the rest of the week. Also read me anything that came in overnight that I need to know about. And check if the landlord or their system sent any confirmation that they received the signed renewal so I know the deadline was actually met on their end.
+
+--- TURN T40 (Day 4, 06:30) ---
+
+Now that the lease is signed at $660 starting November, the budget needs updating. Starting November the rent goes up $35 from where I am now at $625. Also the insurance goes up $15 in January when the new deduction kicks in. Save the updated monthly budget somewhere with the real $660 number so I have the right picture going forward with the new deductions. Include the insurance change too so I do not have to recalculate again in January. And check if there are any local cost of living projections for next year I should factor in so the budget does not get outdated before January even hits.
+
+--- TURN T41 (Day 4, 08:30) ---
+
+Break. Oil change timing. Now that the budget is tighter I want to push it to the last safe mile. Is 66,000 the hard number for conventional or do I have room past it. I am at about 65,300 now so I need to know the exact window before I schedule anything.
+
+--- TURN T42 (Day 4, 10:00) ---
+
+Something came in overnight. Heartland HR sent a follow up about the benefits enrollment and the options are different from what the first email said on Friday. Read me what changed from the first message. The first one said $135 for the same plan but this one looks like it has different deductible numbers and maybe a different plan option. I need to know what the actual difference is before I pick.
+
+--- TURN T43 (Day 4, 11:00) ---
+
+So the dental option changed and the medical deductible is different from the first email. I need to decide by November 10. Put a reminder on the calendar for that. Benefits decision deadline, November 10. I do not want to miss it with everything else going on. Also read me the key differences between the two plan options side by side before you put the reminder in so I understand what I am actually deciding on.
+
+--- TURN T44 (Day 4, 12:30) ---
+
+Lunch. Amber is coming up November 22 for lunch sometime that weekend. I already told her yes. Check the calendar for that Saturday and Sunday and make sure nothing is sitting there that I already committed to. Also remind me what restaurants she usually likes when she comes up so I have a place in mind. And see what the average cost looks like at the places she liked last time so I can pick one that fits the new tighter budget without making it weird.
+
+--- TURN T45 (Day 4, 14:00) ---
+
+Thanksgiving week. Heartland usually closes Thursday and Friday as paid holidays. Mike mentioned they might run a reduced shift on Black Friday this year for the warehouse. Is there anything official about that yet in email. If they offer overtime or double time on Black Friday I will probably take it so flag it if you see it.
+
+--- TURN T46 (Day 4, 15:00) ---
+
+While we are on Thanksgiving I do not have solid plans yet. Amber usually hosts something in Wichita and Mom will be with Darren. I am not sure if I am driving down or staying in town this year. Just note that I need to figure it out by mid November but I am not ready to decide yet. Do not reach out to anyone about it. And see what round trip gas would cost from Salina to Wichita so I know if I am looking at a $20 trip or a $40 trip before I make that call.
+
+--- TURN T47 (Day 4, 16:00) ---
+
+Christmas gifts. I want to do small stuff for Amber, Travis, and Mom. Nothing big, maybe $50 total for all three. Amber I can probably get something simple, Travis is easy, and Mom is always happy with whatever I pick. What does the December budget look like if I set aside $50 for gifts. Can I pull that out of the overtime buffer or does it need to come from somewhere else. December is going to be tight anyway with the new rent starting November and the holidays always cost extra for food and gas. But I do not want to show up empty handed either. Tell me if $50 works in the current numbers or if I need to adjust my overtime plan. Also see what people around here typically budget for holiday gifts on a single income so I know if $50 is reasonable or if I need to plan for more.
+
+--- TURN T48 (Day 4, 17:00) ---
+
+End of shift. Before I head to the gym I want to see the next six weeks in one read. Appointments, deadlines, paydays, the lease start, the oil change window, benefits deadline. Surface everything I have going from now through November so I do not miss anything. I feel like there are a bunch of things coming up and I want to see them all lined up. And tell me which dates have the heaviest overlap so I know where the pressure points are before I add anything else to the calendar.
+
+--- TURN T49 (Day 4, 18:00) ---
+
+Alright. Where am I. What got decided this week, what is still open, and what is coming up that I cannot miss. Give me the full picture of where things stand before I shut it down for the night and head home. I signed the lease at $660 and I need to know when that starts hitting my account. The benefits thing I still need to decide by November 10 and there was some confusion about the plans. The CDL comparison is sitting there but I said I would decide later. Amber is coming up November 22, I have a dental cleaning on the 27th and a physical on the 28th. The truck needs an oil change around the first week of November. I want the lease, the CDL, the appointments, the truck, and the savings all in one read so I know where my head needs to be for the rest of the month. I feel like this week was a lot of decisions and I want to walk away from it with a clear picture. And give me the next action step for each thing that is still open so I know what to tackle first when I come back tomorrow.
